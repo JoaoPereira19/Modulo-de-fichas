@@ -8,7 +8,7 @@ Contexto completo do projeto e ponto em que a última sessão parou. Leia tudo a
 
 Sistema web de gerenciamento de fichas de RPG de **Ordem Paranormal** (2ª edição), feito por **João** como projeto pessoal de férias e para uso exclusivo dele e de cerca de 6 amigos que jogam juntos.
 
-- Repositório no GitHub: `JoaoPereira19/Projeto-de-Ferias`. Na máquina atual a pasta local se chama `Modulo-de-fichas`.
+- Repositório no GitHub: `JoaoPereira19/Modulo-de-fichas` (mesmo nome da pasta local).
 - Referências de regras: livro base *Ordem Paranormal RPG* (PDF), sites RPGpedia e C.R.I.S.
 - Recurso mais desejado pelo grupo, para o **final** do projeto: **quadro investigativo compartilhado por campanha**.
 
